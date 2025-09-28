@@ -1,0 +1,38 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Strava Local Dev Tester</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin: 24px; }
+      button { padding: 8px 12px; border-radius: 8px; border: 1px solid #ccc; background: #f8f8f8; cursor: pointer; }
+      input { padding: 6px 8px; border: 1px solid #ddd; border-radius: 6px; }
+      .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin: 8px 0; }
+      pre { background: #111; color: #ddd; padding: 12px; border-radius: 8px; overflow: auto; }
+      .pill { display:inline-block; padding: 2px 8px; border-radius: 999px; background:#eee; }
+      .muted { color:#666; }
+    </style>
+  </head>
+  <body>
+    <h1>Strava Local Dev Tester</h1>
+    <div class="row">
+      <button id="connect">Connect Strava</button>
+      <button id="status">Check Status</button>
+      <span id="athlete" class="pill muted">not authed</span>
+    </div>
+
+    <h2>Fetch Activities</h2>
+    <div class="row">
+      <label>After (YYYY-MM-DD): <input id="after" type="date" /></label>
+      <label>Before (YYYY-MM-DD): <input id="before" type="date" /></label>
+      <button id="fetch">Fetch All Pages</button>
+      <span id="count" class="pill">0</span>
+    </div>
+
+    <h3>Preview (first 10)</h3>
+    <pre id="out">// results appear here</pre>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
